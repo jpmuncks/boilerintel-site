@@ -1,103 +1,25 @@
 {
   "updated_at": "2026-12-28",
+  "expired_window_days": 365,
+  "expired_since": "2025-12-28",
   "totals": {
     "assets": 946309,
-    "expired": 212432,
-    "due_90d": 61597,
+    "expired": 54501,
+    "due_90d": 61494,
     "defects": 6208,
     "active": 308120,
     "jurisdictions": 12
   },
   "coverage": [
     {
-      "code": "NC",
-      "name": "North Carolina",
-      "total": 307272,
-      "expired": 8442,
-      "due_90d": 10500,
-      "defects": 0,
-      "freshness": "Monthly",
-      "tier": "Public XLSX"
-    },
-    {
-      "code": "MN",
-      "name": "Minnesota",
-      "total": 171844,
-      "expired": 11767,
-      "due_90d": 14422,
-      "defects": 0,
-      "freshness": "Weekly",
-      "tier": "Live CSV"
-    },
-    {
-      "code": "CA-SF",
-      "name": "San Francisco, CA",
-      "total": 107424,
-      "expired": 99163,
-      "due_90d": 2149,
-      "defects": 0,
-      "freshness": "Weekly",
-      "tier": "Live API"
-    },
-    {
-      "code": "NY-NYC",
-      "name": "New York City, NY",
-      "total": 91925,
-      "expired": 2285,
-      "due_90d": 19213,
-      "defects": 4560,
-      "freshness": "Daily",
-      "tier": "Live API + HPD"
-    },
-    {
-      "code": "OK",
-      "name": "Oklahoma",
-      "total": 51362,
-      "expired": 27332,
-      "due_90d": 2753,
-      "defects": 0,
-      "freshness": "Periodic",
-      "tier": "Master XLS"
-    },
-    {
-      "code": "TX",
-      "name": "Texas",
-      "total": 50812,
-      "expired": 36478,
-      "due_90d": 3707,
-      "defects": 0,
-      "freshness": "Manual / FOIA",
-      "tier": "TDLR Export"
-    },
-    {
-      "code": "NH",
-      "name": "New Hampshire",
-      "total": 50583,
-      "expired": 8754,
-      "due_90d": 2619,
-      "defects": 0,
-      "freshness": "Manual / FOIA",
-      "tier": "Public XLSX"
-    },
-    {
       "code": "CA",
       "name": "California (DOSH-PV)",
       "total": 40822,
-      "expired": 12388,
+      "expired": 1816,
       "due_90d": 1404,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "118 Major ZIPs"
-    },
-    {
-      "code": "NE",
-      "name": "Nebraska",
-      "total": 28153,
-      "expired": 2229,
-      "due_90d": 3092,
-      "defects": 0,
-      "freshness": "Monthly",
-      "tier": "Master XLSX"
     },
     {
       "code": "DE",
@@ -113,7 +35,7 @@
       "code": "FL",
       "name": "Florida",
       "total": 13730,
-      "expired": 3594,
+      "expired": 1834,
       "due_90d": 1738,
       "defects": 1648,
       "freshness": "Live",
@@ -128,6 +50,86 @@
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Age & Spec"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "total": 171844,
+      "expired": 6977,
+      "due_90d": 14422,
+      "defects": 0,
+      "freshness": "Weekly",
+      "tier": "Live CSV"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "total": 28153,
+      "expired": 1965,
+      "due_90d": 3092,
+      "defects": 0,
+      "freshness": "Monthly",
+      "tier": "Master XLSX"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "total": 50583,
+      "expired": 787,
+      "due_90d": 2516,
+      "defects": 0,
+      "freshness": "Manual / FOIA",
+      "tier": "Public XLSX"
+    },
+    {
+      "code": "NY-NYC",
+      "name": "New York City, NY",
+      "total": 91925,
+      "expired": 653,
+      "due_90d": 19213,
+      "defects": 4560,
+      "freshness": "Daily",
+      "tier": "Live API + HPD"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "total": 307272,
+      "expired": 7894,
+      "due_90d": 10500,
+      "defects": 0,
+      "freshness": "Monthly",
+      "tier": "Public XLSX"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "total": 51362,
+      "expired": 7275,
+      "due_90d": 2753,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Master XLS"
+    },
+    {
+      "code": "CA-SF",
+      "name": "San Francisco, CA",
+      "total": 107424,
+      "expired": 8112,
+      "due_90d": 2149,
+      "defects": 0,
+      "freshness": "Weekly",
+      "tier": "Live API"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "total": 50812,
+      "expired": 17188,
+      "due_90d": 3707,
+      "defects": 0,
+      "freshness": "Manual / FOIA",
+      "tier": "TDLR Export"
     }
   ]
 }
