@@ -1,14 +1,24 @@
 {
   "updated_at": "2026-12-28",
   "totals": {
-    "assets": 588454,
-    "expired": 195236,
-    "due_90d": 48478,
+    "assets": 895726,
+    "expired": 203678,
+    "due_90d": 58978,
     "defects": 6208,
-    "active": 217153,
-    "jurisdictions": 10
+    "active": 289346,
+    "jurisdictions": 11
   },
   "coverage": [
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "total": 307272,
+      "expired": 8442,
+      "due_90d": 10500,
+      "defects": 0,
+      "freshness": "Monthly",
+      "tier": "Public XLSX"
+    },
     {
       "code": "MN",
       "name": "Minnesota",
