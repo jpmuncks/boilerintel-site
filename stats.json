@@ -1,12 +1,12 @@
 {
   "updated_at": "2026-12-28",
   "totals": {
-    "assets": 537642,
-    "expired": 158758,
-    "due_90d": 44771,
+    "assets": 588454,
+    "expired": 195236,
+    "due_90d": 48478,
     "defects": 6208,
-    "active": 206526,
-    "jurisdictions": 9
+    "active": 217153,
+    "jurisdictions": 10
   },
   "coverage": [
     {
@@ -50,14 +50,24 @@
       "tier": "Master XLS"
     },
     {
+      "code": "TX",
+      "name": "Texas",
+      "total": 50812,
+      "expired": 36478,
+      "due_90d": 3707,
+      "defects": 0,
+      "freshness": "Manual / FOIA",
+      "tier": "TDLR Export"
+    },
+    {
       "code": "CA",
       "name": "California (DOSH-PV)",
       "total": 40822,
       "expired": 12388,
       "due_90d": 1404,
       "defects": 0,
-      "freshness": "Live",
-      "tier": "30 Major ZIPs"
+      "freshness": "Weekly",
+      "tier": "118 Major ZIPs"
     },
     {
       "code": "NE",
