@@ -3,12 +3,12 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-28",
   "totals": {
-    "assets": 511990,
-    "expired": 39887,
-    "due_90d": 58391,
-    "defects": 6293,
-    "active": 260723,
-    "jurisdictions": 9
+    "assets": 640704,
+    "expired": 55915,
+    "due_90d": 71773,
+    "defects": 6303,
+    "active": 352233,
+    "jurisdictions": 11
   },
   "coverage": [
     {
@@ -34,10 +34,10 @@
     {
       "code": "FL",
       "name": "Florida",
-      "total": 13733,
+      "total": 13736,
       "expired": 1849,
       "due_90d": 1734,
-      "defects": 1652,
+      "defects": 1662,
       "freshness": "Live",
       "tier": "Overdue + Violations"
     },
@@ -72,6 +72,16 @@
       "tier": "Master XLSX"
     },
     {
+      "code": "NY",
+      "name": "New York (Non-NYC)",
+      "total": 86787,
+      "expired": 15255,
+      "due_90d": 11030,
+      "defects": 0,
+      "freshness": "Manual / FOIA",
+      "tier": "NYSDOL Export"
+    },
+    {
       "code": "NY-NYC",
       "name": "New York City, NY",
       "total": 91925,
@@ -100,6 +110,16 @@
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Master XLS"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "total": 41924,
+      "expired": 773,
+      "due_90d": 2352,
+      "defects": 0,
+      "freshness": "Weekly",
+      "tier": "Live CSV"
     }
   ]
 }
