@@ -8,7 +8,7 @@
     "due_90d": 71773,
     "defects": 6303,
     "active": 352233,
-    "jurisdictions": 11
+    "jurisdictions": 10
   },
   "coverage": [
     {
@@ -73,23 +73,13 @@
     },
     {
       "code": "NY",
-      "name": "New York (Non-NYC)",
-      "total": 86787,
-      "expired": 15255,
-      "due_90d": 11030,
-      "defects": 0,
-      "freshness": "Manual / FOIA",
-      "tier": "NYSDOL Export"
-    },
-    {
-      "code": "NY-NYC",
-      "name": "New York City, NY",
-      "total": 91925,
-      "expired": 654,
-      "due_90d": 19257,
+      "name": "New York",
+      "total": 178712,
+      "expired": 15909,
+      "due_90d": 30287,
       "defects": 4560,
-      "freshness": "Daily",
-      "tier": "Live API + HPD"
+      "freshness": "Daily / FOIA",
+      "tier": "NYSDOL + NYC DOB"
     },
     {
       "code": "OH",
