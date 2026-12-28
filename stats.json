@@ -3,23 +3,23 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-28",
   "totals": {
-    "assets": 483661,
-    "expired": 32691,
-    "due_90d": 55178,
+    "assets": 511990,
+    "expired": 39887,
+    "due_90d": 58391,
     "defects": 6293,
-    "active": 251151,
-    "jurisdictions": 10
+    "active": 260723,
+    "jurisdictions": 9
   },
   "coverage": [
     {
       "code": "CA",
-      "name": "California (DOSH-PV)",
-      "total": 43180,
-      "expired": 1912,
-      "due_90d": 1471,
+      "name": "California",
+      "total": 178936,
+      "expired": 17220,
+      "due_90d": 6842,
       "defects": 0,
       "freshness": "Weekly",
-      "tier": "118 Major ZIPs"
+      "tier": "DOSH-PV + SF + LA"
     },
     {
       "code": "DE",
@@ -100,16 +100,6 @@
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Master XLS"
-    },
-    {
-      "code": "CA-SF",
-      "name": "San Francisco, CA",
-      "total": 107427,
-      "expired": 8112,
-      "due_90d": 2158,
-      "defects": 0,
-      "freshness": "Weekly",
-      "tier": "Live API"
     }
   ]
 }
