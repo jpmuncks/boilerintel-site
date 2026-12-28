@@ -201,8 +201,6 @@
           <thead>
             <tr>
               <th>Jurisdiction</th>
-              <th>Feed Type</th>
-              <th>Refresh Cadence</th>
               <th style="text-align:right">Total Assets</th>
               <th style="text-align:right">Expired</th>
               <th style="text-align:right">Due 90 Days</th>
@@ -344,11 +342,11 @@
           document.getElementById("updatedNote").textContent =
             `Aggregate counts verified ${data.updated_at}. Individual facility records, owner contacts, and CSV exports are licensed privately by territory.`;
         }
-        const rows = (data.coverage || []).map(c => `
+        const rows = [...(data.coverage || [])]
+          .sort((a, b) => (a.name || "").localeCompare(b.name || ""))
+          .map(c => `
           <tr>
             <td><strong>${esc(c.name)}</strong> <span class="note">(${esc(c.code)})</span></td>
-            <td><span class="pill">${esc(c.tier)}</span></td>
-            <td class="note">${esc(c.freshness)}</td>
             <td class="num">${fmt(c.total)}</td>
             <td class="num" style="color:${c.expired ? 'var(--danger)' : 'var(--muted)'}">${c.expired ? fmt(c.expired) : '—'}</td>
             <td class="num" style="color:${c.due_90d ? 'var(--warn)' : 'var(--muted)'}">${c.due_90d ? fmt(c.due_90d) : '—'}</td>
