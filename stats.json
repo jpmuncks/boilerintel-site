@@ -1,12 +1,12 @@
 {
   "updated_at": "2026-12-28",
   "totals": {
-    "assets": 895726,
-    "expired": 203678,
-    "due_90d": 58978,
+    "assets": 946309,
+    "expired": 212432,
+    "due_90d": 61597,
     "defects": 6208,
-    "active": 289346,
-    "jurisdictions": 11
+    "active": 308120,
+    "jurisdictions": 12
   },
   "coverage": [
     {
@@ -68,6 +68,16 @@
       "defects": 0,
       "freshness": "Manual / FOIA",
       "tier": "TDLR Export"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "total": 50583,
+      "expired": 8754,
+      "due_90d": 2619,
+      "defects": 0,
+      "freshness": "Manual / FOIA",
+      "tier": "Public XLSX"
     },
     {
       "code": "CA",
