@@ -3,7 +3,7 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-28",
   "totals": {
-    "assets": 483660,
+    "assets": 483661,
     "expired": 32691,
     "due_90d": 55178,
     "defects": 6293,
@@ -104,7 +104,7 @@
     {
       "code": "CA-SF",
       "name": "San Francisco, CA",
-      "total": 107426,
+      "total": 107427,
       "expired": 8112,
       "due_90d": 2158,
       "defects": 0,
