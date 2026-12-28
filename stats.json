@@ -1,22 +1,103 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "totals": {
-    "assets": 507525,
-    "expired": 149910,
-    "due_90d": 43717,
+    "assets": 537642,
+    "expired": 158758,
+    "due_90d": 44771,
     "defects": 6208,
-    "active": 186311,
+    "active": 206526,
     "jurisdictions": 9
   },
   "coverage": [
-    { "code": "MN", "name": "Minnesota", "total": 171844, "expired": 11767, "due_90d": 14422, "defects": 0, "freshness": "Weekly", "tier": "Live CSV" },
-    { "code": "CA-SF", "name": "San Francisco, CA", "total": 107424, "expired": 99163, "due_90d": 2149, "defects": 0, "freshness": "Weekly", "tier": "Live API" },
-    { "code": "NY-NYC", "name": "New York City, NY", "total": 91925, "expired": 2285, "due_90d": 19213, "defects": 4560, "freshness": "Daily", "tier": "Live API + HPD" },
-    { "code": "OK", "name": "Oklahoma", "total": 51362, "expired": 27332, "due_90d": 2753, "defects": 0, "freshness": "Periodic", "tier": "Master XLS" },
-    { "code": "NE", "name": "Nebraska", "total": 28153, "expired": 2229, "due_90d": 3092, "defects": 0, "freshness": "Monthly", "tier": "Master XLSX" },
-    { "code": "DE", "name": "Delaware", "total": 21686, "expired": 0, "due_90d": 0, "defects": 0, "freshness": "Open Data", "tier": "Age & Spec" },
-    { "code": "FL", "name": "Florida", "total": 13730, "expired": 3594, "due_90d": 1738, "defects": 1648, "freshness": "Live", "tier": "Overdue + Violations" },
-    { "code": "CA", "name": "California (DOSH-PV)", "total": 10705, "expired": 3540, "due_90d": 350, "defects": 0, "freshness": "Live", "tier": "30 Major ZIPs" },
-    { "code": "HI", "name": "Hawaii", "total": 10696, "expired": 0, "due_90d": 0, "defects": 0, "freshness": "Periodic", "tier": "Age & Spec" }
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "total": 171844,
+      "expired": 11767,
+      "due_90d": 14422,
+      "defects": 0,
+      "freshness": "Weekly",
+      "tier": "Live CSV"
+    },
+    {
+      "code": "CA-SF",
+      "name": "San Francisco, CA",
+      "total": 107424,
+      "expired": 99163,
+      "due_90d": 2149,
+      "defects": 0,
+      "freshness": "Weekly",
+      "tier": "Live API"
+    },
+    {
+      "code": "NY-NYC",
+      "name": "New York City, NY",
+      "total": 91925,
+      "expired": 2285,
+      "due_90d": 19213,
+      "defects": 4560,
+      "freshness": "Daily",
+      "tier": "Live API + HPD"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "total": 51362,
+      "expired": 27332,
+      "due_90d": 2753,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Master XLS"
+    },
+    {
+      "code": "CA",
+      "name": "California (DOSH-PV)",
+      "total": 40822,
+      "expired": 12388,
+      "due_90d": 1404,
+      "defects": 0,
+      "freshness": "Live",
+      "tier": "30 Major ZIPs"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "total": 28153,
+      "expired": 2229,
+      "due_90d": 3092,
+      "defects": 0,
+      "freshness": "Monthly",
+      "tier": "Master XLSX"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "total": 21686,
+      "expired": 0,
+      "due_90d": 0,
+      "defects": 0,
+      "freshness": "Open Data",
+      "tier": "Age & Spec"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "total": 13730,
+      "expired": 3594,
+      "due_90d": 1738,
+      "defects": 1648,
+      "freshness": "Live",
+      "tier": "Overdue + Violations"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "total": 10696,
+      "expired": 0,
+      "due_90d": 0,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Age & Spec"
+    }
   ]
 }
