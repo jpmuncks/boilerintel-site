@@ -3,11 +3,11 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-28",
   "totals": {
-    "assets": 946309,
+    "assets": 586104,
     "expired": 54501,
     "due_90d": 61494,
     "defects": 6208,
-    "active": 308120,
+    "active": 308029,
     "jurisdictions": 12
   },
   "coverage": [
@@ -24,7 +24,7 @@
     {
       "code": "DE",
       "name": "Delaware",
-      "total": 21686,
+      "total": 12930,
       "expired": 0,
       "due_90d": 0,
       "defects": 0,
@@ -54,7 +54,7 @@
     {
       "code": "MN",
       "name": "Minnesota",
-      "total": 171844,
+      "total": 81226,
       "expired": 6977,
       "due_90d": 14422,
       "defects": 0,
@@ -64,7 +64,7 @@
     {
       "code": "NE",
       "name": "Nebraska",
-      "total": 28153,
+      "total": 12989,
       "expired": 1965,
       "due_90d": 3092,
       "defects": 0,
@@ -74,7 +74,7 @@
     {
       "code": "NH",
       "name": "New Hampshire",
-      "total": 50583,
+      "total": 22813,
       "expired": 787,
       "due_90d": 2516,
       "defects": 0,
@@ -94,7 +94,7 @@
     {
       "code": "NC",
       "name": "North Carolina",
-      "total": 307272,
+      "total": 91135,
       "expired": 7894,
       "due_90d": 10500,
       "defects": 0,
@@ -104,7 +104,7 @@
     {
       "code": "OK",
       "name": "Oklahoma",
-      "total": 51362,
+      "total": 49602,
       "expired": 7275,
       "due_90d": 2753,
       "defects": 0,
