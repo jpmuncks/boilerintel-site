@@ -3,20 +3,20 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-28",
   "totals": {
-    "assets": 586104,
-    "expired": 54501,
-    "due_90d": 61494,
-    "defects": 6208,
-    "active": 308029,
-    "jurisdictions": 12
+    "assets": 483660,
+    "expired": 32691,
+    "due_90d": 55178,
+    "defects": 6293,
+    "active": 251151,
+    "jurisdictions": 10
   },
   "coverage": [
     {
       "code": "CA",
       "name": "California (DOSH-PV)",
-      "total": 40822,
-      "expired": 1816,
-      "due_90d": 1404,
+      "total": 43180,
+      "expired": 1912,
+      "due_90d": 1471,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "118 Major ZIPs"
@@ -34,10 +34,10 @@
     {
       "code": "FL",
       "name": "Florida",
-      "total": 13730,
-      "expired": 1834,
-      "due_90d": 1738,
-      "defects": 1648,
+      "total": 13733,
+      "expired": 1849,
+      "due_90d": 1734,
+      "defects": 1652,
       "freshness": "Live",
       "tier": "Overdue + Violations"
     },
@@ -56,7 +56,7 @@
       "name": "Minnesota",
       "total": 81226,
       "expired": 6977,
-      "due_90d": 14422,
+      "due_90d": 14424,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live CSV"
@@ -72,34 +72,24 @@
       "tier": "Master XLSX"
     },
     {
-      "code": "NH",
-      "name": "New Hampshire",
-      "total": 22813,
-      "expired": 787,
-      "due_90d": 2516,
-      "defects": 0,
-      "freshness": "Manual / FOIA",
-      "tier": "Public XLSX"
-    },
-    {
       "code": "NY-NYC",
       "name": "New York City, NY",
       "total": 91925,
-      "expired": 653,
-      "due_90d": 19213,
+      "expired": 654,
+      "due_90d": 19257,
       "defects": 4560,
       "freshness": "Daily",
       "tier": "Live API + HPD"
     },
     {
-      "code": "NC",
-      "name": "North Carolina",
-      "total": 91135,
-      "expired": 7894,
-      "due_90d": 10500,
-      "defects": 0,
-      "freshness": "Monthly",
-      "tier": "Public XLSX"
+      "code": "OH",
+      "name": "Ohio",
+      "total": 59953,
+      "expired": 3947,
+      "due_90d": 10289,
+      "defects": 81,
+      "freshness": "Daily",
+      "tier": "Live ZIP CSV"
     },
     {
       "code": "OK",
@@ -114,22 +104,12 @@
     {
       "code": "CA-SF",
       "name": "San Francisco, CA",
-      "total": 107424,
+      "total": 107426,
       "expired": 8112,
-      "due_90d": 2149,
+      "due_90d": 2158,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live API"
-    },
-    {
-      "code": "TX",
-      "name": "Texas",
-      "total": 50812,
-      "expired": 17188,
-      "due_90d": 3707,
-      "defects": 0,
-      "freshness": "Manual / FOIA",
-      "tier": "TDLR Export"
     }
   ]
 }
