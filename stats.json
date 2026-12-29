@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "expired_window_days": 365,
-  "expired_since": "2025-12-28",
+  "expired_since": "2025-12-29",
   "totals": {
-    "assets": 640704,
-    "expired": 55915,
-    "due_90d": 71773,
-    "defects": 6303,
-    "active": 352233,
-    "jurisdictions": 10
+    "assets": 641272,
+    "expired": 55584,
+    "due_90d": 71066,
+    "defects": 6309,
+    "active": 353839,
+    "jurisdictions": 11
   },
   "coverage": [
     {
       "code": "CA",
       "name": "California",
-      "total": 178936,
-      "expired": 17220,
-      "due_90d": 6842,
+      "total": 178959,
+      "expired": 17207,
+      "due_90d": 6851,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "DOSH-PV + SF + LA"
@@ -34,10 +34,10 @@
     {
       "code": "FL",
       "name": "Florida",
-      "total": 13736,
-      "expired": 1849,
-      "due_90d": 1734,
-      "defects": 1662,
+      "total": 13738,
+      "expired": 1848,
+      "due_90d": 1733,
+      "defects": 1660,
       "freshness": "Live",
       "tier": "Overdue + Violations"
     },
@@ -54,9 +54,9 @@
     {
       "code": "MN",
       "name": "Minnesota",
-      "total": 81226,
-      "expired": 6977,
-      "due_90d": 14424,
+      "total": 81251,
+      "expired": 6637,
+      "due_90d": 13618,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live CSV"
@@ -74,10 +74,10 @@
     {
       "code": "NY",
       "name": "New York",
-      "total": 178712,
-      "expired": 15909,
-      "due_90d": 30287,
-      "defects": 4560,
+      "total": 178818,
+      "expired": 15899,
+      "due_90d": 30323,
+      "defects": 4561,
       "freshness": "Daily / FOIA",
       "tier": "NYSDOL + NYC DOB"
     },
@@ -110,6 +110,16 @@
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live CSV"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "total": 412,
+      "expired": 33,
+      "due_90d": 55,
+      "defects": 7,
+      "freshness": "Manual / FOIA",
+      "tier": "FOIA XLSX + Violations"
     }
   ]
 }
