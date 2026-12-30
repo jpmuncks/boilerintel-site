@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "expired_window_days": 365,
-  "expired_since": "2025-12-29",
+  "expired_since": "2025-12-30",
   "totals": {
-    "assets": 641272,
-    "expired": 55584,
-    "due_90d": 71066,
-    "defects": 6309,
-    "active": 353839,
-    "jurisdictions": 11
+    "assets": 653939,
+    "expired": 56889,
+    "due_90d": 72506,
+    "defects": 6343,
+    "active": 363276,
+    "jurisdictions": 12
   },
   "coverage": [
     {
       "code": "CA",
       "name": "California",
       "total": 178959,
-      "expired": 17207,
-      "due_90d": 6851,
+      "expired": 17277,
+      "due_90d": 6863,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "DOSH-PV + SF + LA"
@@ -34,10 +34,10 @@
     {
       "code": "FL",
       "name": "Florida",
-      "total": 13738,
-      "expired": 1848,
-      "due_90d": 1733,
-      "defects": 1660,
+      "total": 13740,
+      "expired": 1851,
+      "due_90d": 1740,
+      "defects": 1667,
       "freshness": "Live",
       "tier": "Overdue + Violations"
     },
@@ -62,6 +62,16 @@
       "tier": "Live CSV"
     },
     {
+      "code": "ND",
+      "name": "ND",
+      "total": 12177,
+      "expired": 1251,
+      "due_90d": 1163,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Public Registry"
+    },
+    {
       "code": "NE",
       "name": "Nebraska",
       "total": 12989,
@@ -74,10 +84,10 @@
     {
       "code": "NY",
       "name": "New York",
-      "total": 178818,
-      "expired": 15899,
-      "due_90d": 30323,
-      "defects": 4561,
+      "total": 179306,
+      "expired": 15880,
+      "due_90d": 30555,
+      "defects": 4588,
       "freshness": "Daily / FOIA",
       "tier": "NYSDOL + NYC DOB"
     },
@@ -96,7 +106,7 @@
       "name": "Oklahoma",
       "total": 49602,
       "expired": 7275,
-      "due_90d": 2753,
+      "due_90d": 2778,
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Master XLS"
@@ -116,7 +126,7 @@
       "name": "West Virginia",
       "total": 412,
       "expired": 33,
-      "due_90d": 55,
+      "due_90d": 56,
       "defects": 7,
       "freshness": "Manual / FOIA",
       "tier": "FOIA XLSX + Violations"
