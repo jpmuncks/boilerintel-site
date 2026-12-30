@@ -3,23 +3,33 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-30",
   "totals": {
-    "assets": 653939,
-    "expired": 56889,
-    "due_90d": 72506,
+    "assets": 655711,
+    "expired": 57316,
+    "due_90d": 72669,
     "defects": 6343,
-    "active": 363276,
-    "jurisdictions": 12
+    "active": 363517,
+    "jurisdictions": 13
   },
   "coverage": [
     {
       "code": "CA",
       "name": "California",
-      "total": 178959,
-      "expired": 17277,
-      "due_90d": 6863,
+      "total": 178982,
+      "expired": 17276,
+      "due_90d": 6865,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "DOSH-PV + SF + LA"
+    },
+    {
+      "code": "DC",
+      "name": "DC",
+      "total": 1742,
+      "expired": 484,
+      "due_90d": 173,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Public Registry"
     },
     {
       "code": "DE",
@@ -34,9 +44,9 @@
     {
       "code": "FL",
       "name": "Florida",
-      "total": 13740,
-      "expired": 1851,
-      "due_90d": 1740,
+      "total": 13744,
+      "expired": 1795,
+      "due_90d": 1731,
       "defects": 1667,
       "freshness": "Live",
       "tier": "Overdue + Violations"
@@ -54,9 +64,9 @@
     {
       "code": "MN",
       "name": "Minnesota",
-      "total": 81251,
+      "total": 81253,
       "expired": 6637,
-      "due_90d": 13618,
+      "due_90d": 13615,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live CSV"
@@ -114,7 +124,7 @@
     {
       "code": "OR",
       "name": "Oregon",
-      "total": 41924,
+      "total": 41925,
       "expired": 773,
       "due_90d": 2352,
       "defects": 0,
