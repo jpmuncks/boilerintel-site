@@ -3,12 +3,12 @@
   "expired_window_days": 365,
   "expired_since": "2025-12-30",
   "totals": {
-    "assets": 655711,
-    "expired": 57316,
-    "due_90d": 72669,
-    "defects": 6343,
-    "active": 363517,
-    "jurisdictions": 13
+    "assets": 787182,
+    "expired": 64665,
+    "due_90d": 76835,
+    "defects": 6371,
+    "active": 402898,
+    "jurisdictions": 14
   },
   "coverage": [
     {
@@ -45,9 +45,9 @@
       "code": "FL",
       "name": "Florida",
       "total": 13744,
-      "expired": 1795,
-      "due_90d": 1731,
-      "defects": 1667,
+      "expired": 1796,
+      "due_90d": 1730,
+      "defects": 1668,
       "freshness": "Live",
       "tier": "Overdue + Violations"
     },
@@ -94,10 +94,10 @@
     {
       "code": "NY",
       "name": "New York",
-      "total": 179306,
-      "expired": 15880,
-      "due_90d": 30555,
-      "defects": 4588,
+      "total": 179834,
+      "expired": 15860,
+      "due_90d": 30550,
+      "defects": 4615,
       "freshness": "Daily / FOIA",
       "tier": "NYSDOL + NYC DOB"
     },
@@ -140,6 +140,16 @@
       "defects": 7,
       "freshness": "Manual / FOIA",
       "tier": "FOIA XLSX + Violations"
+    },
+    {
+      "code": "WI",
+      "name": "WI",
+      "total": 130943,
+      "expired": 7368,
+      "due_90d": 4172,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Public Registry"
     }
   ]
 }
