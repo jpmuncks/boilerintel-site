@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "expired_window_days": 365,
-  "expired_since": "2025-12-30",
+  "expired_since": "2025-12-31",
   "totals": {
-    "assets": 787182,
-    "expired": 64665,
-    "due_90d": 76835,
-    "defects": 6371,
-    "active": 402898,
-    "jurisdictions": 14
+    "assets": 814758,
+    "expired": 67030,
+    "due_90d": 88446,
+    "defects": 6407,
+    "active": 414004,
+    "jurisdictions": 15
   },
   "coverage": [
     {
       "code": "CA",
       "name": "California",
-      "total": 178982,
-      "expired": 17276,
-      "due_90d": 6865,
+      "total": 179000,
+      "expired": 17281,
+      "due_90d": 6894,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "DOSH-PV + SF + LA"
@@ -25,8 +25,8 @@
       "code": "DC",
       "name": "DC",
       "total": 1742,
-      "expired": 484,
-      "due_90d": 173,
+      "expired": 485,
+      "due_90d": 178,
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Public Registry"
@@ -45,8 +45,8 @@
       "code": "FL",
       "name": "Florida",
       "total": 13744,
-      "expired": 1796,
-      "due_90d": 1730,
+      "expired": 1805,
+      "due_90d": 1743,
       "defects": 1668,
       "freshness": "Live",
       "tier": "Overdue + Violations"
@@ -64,9 +64,9 @@
     {
       "code": "MN",
       "name": "Minnesota",
-      "total": 81253,
-      "expired": 6637,
-      "due_90d": 13615,
+      "total": 81261,
+      "expired": 6639,
+      "due_90d": 13616,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live CSV"
@@ -75,8 +75,8 @@
       "code": "ND",
       "name": "ND",
       "total": 12177,
-      "expired": 1251,
-      "due_90d": 1163,
+      "expired": 1256,
+      "due_90d": 1161,
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Public Registry"
@@ -86,7 +86,7 @@
       "name": "Nebraska",
       "total": 12989,
       "expired": 1965,
-      "due_90d": 3092,
+      "due_90d": 4034,
       "defects": 0,
       "freshness": "Monthly",
       "tier": "Master XLSX"
@@ -94,19 +94,29 @@
     {
       "code": "NY",
       "name": "New York",
-      "total": 179834,
-      "expired": 15860,
-      "due_90d": 30550,
-      "defects": 4615,
+      "total": 180464,
+      "expired": 15943,
+      "due_90d": 30985,
+      "defects": 4651,
       "freshness": "Daily / FOIA",
       "tier": "NYSDOL + NYC DOB"
+    },
+    {
+      "code": "NV",
+      "name": "NV",
+      "total": 26920,
+      "expired": 2221,
+      "due_90d": 2441,
+      "defects": 0,
+      "freshness": "Periodic",
+      "tier": "Public Registry"
     },
     {
       "code": "OH",
       "name": "Ohio",
       "total": 59953,
-      "expired": 3947,
-      "due_90d": 10289,
+      "expired": 3948,
+      "due_90d": 14783,
       "defects": 81,
       "freshness": "Daily",
       "tier": "Live ZIP CSV"
@@ -115,8 +125,8 @@
       "code": "OK",
       "name": "Oklahoma",
       "total": 49602,
-      "expired": 7275,
-      "due_90d": 2778,
+      "expired": 7316,
+      "due_90d": 3897,
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Master XLS"
@@ -124,9 +134,9 @@
     {
       "code": "OR",
       "name": "Oregon",
-      "total": 41925,
+      "total": 41929,
       "expired": 773,
-      "due_90d": 2352,
+      "due_90d": 4176,
       "defects": 0,
       "freshness": "Weekly",
       "tier": "Live CSV"
@@ -144,9 +154,9 @@
     {
       "code": "WI",
       "name": "WI",
-      "total": 130943,
-      "expired": 7368,
-      "due_90d": 4172,
+      "total": 130939,
+      "expired": 7365,
+      "due_90d": 4482,
       "defects": 0,
       "freshness": "Periodic",
       "tier": "Public Registry"
